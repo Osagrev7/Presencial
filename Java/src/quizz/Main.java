@@ -1,21 +1,22 @@
 package quizz;
 
+import java.util.List;
 import java.util.Scanner;
 
 public class Main {
 
     public static void main(String[] args) {
 
-        Scanner sc = new Scanner(System.in);
+        Jugador jugador = new Jugador();
 
-        Jugador jugador = new Jugador("leo", 0,0,0);
-        //Pregunta pregunta = new Pregunta("facil");
+        List<Jugador> prueba = jugador.registrarPartida();
 
-        jugador.sumarPuntos(sc);
+        int jugadorNuevo = 0;
 
-        System.out.println(jugador.getPuntuacionTotal());
-        //System.out.println(pregunta.getDificultad());
+        prueba.add(new Jugador("leo",jugadorNuevo,jugadorNuevo,jugadorNuevo));
 
+
+        jugador.mostratInformacion(prueba);
 
     }
 }
