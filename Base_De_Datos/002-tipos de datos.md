@@ -1,10 +1,14 @@
 # Tipos enteros 
 
-TINYINT  1 BYTE  
-SMALLINT 2 bytes
-MEDIUMINT 3 bytes 
-INT 4 bytes 
-BIGINT  8 bytes 
+
+| TIPOS     | BYTE |
+| --------- | ---- |
+| TYNYINT   | 1    |
+| SMALLINT  | 2    |
+| MEDIUMINT | 3    |
+| INT       | 4    |
+| BIGINT    | 8    |
+
 # Tipos flotantes 
 
 Float (M,D) ejemplo 222,22 M es numero total de enteros y D en numero total decimales. (3,2)

@@ -45,12 +45,12 @@
                 "state": {
                   "type": "markdown",
                   "state": {
-                    "file": "002-Ejemplo.md",
+                    "file": "002-tipos de datos.md",
                     "mode": "source",
                     "source": false
                   },
                   "icon": "lucide-file",
-                  "title": "002-Ejemplo"
+                  "title": "002-tipos de datos"
                 }
               }
             ],
@@ -246,12 +246,12 @@
   },
   "active": "91f34f75a21abdf9",
   "lastOpenFiles": [
-    "002-tipos de datos.md",
     "002-Ejemplo.md",
     "Entidad-relacion/001-ejer.md",
+    "Entidad-relacion/{5489E105-C9DD-4881-BF21-D96C271EE74F}.png",
+    "002-tipos de datos.md",
     "Sin nombre 1",
     "Sin nombre",
-    "Entidad-relacion/{5489E105-C9DD-4881-BF21-D96C271EE74F}.png",
     "Entidad-relacion"
   ]
 }
